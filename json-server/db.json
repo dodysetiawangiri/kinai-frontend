@@ -1,0 +1,62 @@
+{
+  "recommendations": [
+    {
+      "id": 1,
+      "job": "Menyusun kebijakan SDM",
+      "level": "Eselon II"
+    },
+    {
+      "id": 2,
+      "job": "Menganalisis kebutuhan diklat",
+      "level": "Eselon III"
+    },
+    {
+      "id": 3,
+      "job": "Menyusun laporan kegiatan",
+      "level": "Staf"
+    }
+  ],
+  "organization": [
+    {
+      "id": 1,
+      "name": "Bidang SDM",
+      "value": 30
+    },
+    {
+      "id": 2,
+      "name": "Bidang Keuangan",
+      "value": 25
+    },
+    {
+      "id": 3,
+      "name": "Bidang Pelayanan",
+      "value": 45
+    }
+  ],
+  "monitoring": {
+    "progress": 72,
+    "feedback": "Aktivitas Anda tinggi pada bidang koordinasi, namun hasil laporan belum dipublikasikan. Disarankan update hasil di sistem paling lambat Jumat."
+  },
+  "skp": [
+    {
+      "id": 1,
+      "job": "Menyusun kebijakan SDM",
+      "level": "Eselon II",
+      "tujuan": "Meningkatkan efektivitas pelayanan",
+      "indikator": "persentase peningkatan",
+      "target": "90",
+      "periode": "Triwulan I",
+      "createdAt": "2025-10-21T02:45:17.751Z"
+    },
+    {
+      "id": 11,
+      "job": "Merancang indikator kinerja baru sesuai Renstra",
+      "level": "Eselon II",
+      "tujuan": "Meningkatkan efektivitas",
+      "indikator": "Persentase peningkatan",
+      "target": "90",
+      "periode": "Triwulan I",
+      "createdAt": "2025-10-21T04:02:05.741Z"
+    }
+  ]
+}
